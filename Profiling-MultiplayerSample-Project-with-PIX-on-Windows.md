@@ -104,9 +104,16 @@ Here is an example of how a profile marker is added in the code:
 AZ_PROFILE_SCOPE(MULTIPLAYER, "MultiplayerSystemComponent: OnTick");
 ```
 
+
+
+
 ## Configuring `Spawning Perf Test` Level
 
 `Spawning Perf Test` level spawns a number of prefab instances within a given area.
+
+![image](https://user-images.githubusercontent.com/5432499/154868873-1053e9b8-015b-42fa-a76a-b583736e2320.png)
+
+
 
 You can configure the behavior of the level using `Test Spawner` entity.
 
