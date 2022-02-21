@@ -96,7 +96,7 @@ Refer to [Pix Profiler Documentation](https://devblogs.microsoft.com/pix/documen
 
 ![image](https://user-images.githubusercontent.com/5432499/154866308-3b097cbf-bfbf-4157-a555-90a979104ac5.png)
 
-12. Once you zoom enough you will find Multiplayer profile markers.
+12. Once you zoom in enough you will find Multiplayer profile markers.
 
 ![image](https://user-images.githubusercontent.com/5432499/154866352-f5b46477-eddf-4fec-99d6-725d4e39b053.png)
 
