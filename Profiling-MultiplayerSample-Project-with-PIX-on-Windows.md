@@ -16,7 +16,9 @@ The instructions on enabling PIX profiler support in O3DE can be found [here](ht
 ![image](https://user-images.githubusercontent.com/5432499/154865718-96ff9daa-e4a4-4b3b-b313-32050defdbe7.png)
 
 
-### Step 2. Setup Client and Server
+### (Optional) Step 2. Setup Client and Server
+
+*Note*: if you need to change the default level of Multiplayer Sample, then here are the instructions.
 
 Under project root, there should be 2 files: client.cfg and server.cfg. File client.cfg should contain:
 
